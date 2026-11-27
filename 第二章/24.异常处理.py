@@ -27,3 +27,22 @@ except Exception as e:
 
 finally:  # 无论程序是否正常运行,finally代码块中的代码都会运行
     print("资源释放 ~")
+
+
+
+
+# 异常的传递
+def fun1():
+    print("fun1...running...")
+    fun2()
+
+def fun2():
+    print("fun2...running...")
+    fun3()
+
+def fun3():
+    print("fun3...running...")
+    print(my_color)
+
+if __name__ == '__main__':
+    fun1()
